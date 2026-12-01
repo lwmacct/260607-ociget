@@ -14,7 +14,7 @@ type Config struct {
 }
 
 // Manager owns configuration loading, schema validation, and CLI integration.
-var Manager = cfgm.New(DefaultConfig())
+var Manager = cfgm.MustNew(DefaultConfig())
 
 // Server contains backend runtime settings.
 //

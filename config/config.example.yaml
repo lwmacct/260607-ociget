@@ -18,9 +18,10 @@ server:
           certificate: "${APP_DATA:-.local/data}/ssl/fullchain.pem" # TLS 证书路径或 URI
           private-key: "${APP_DATA:-.local/data}/ssl/privkey.pem" # TLS 私钥路径或 URI
       default-certificate: "default" # 未匹配 SNI 时使用的证书 ID
-      poll-interval: 5m0s # 证书来源兜底轮询间隔
+      poll-interval: 5m0s # 证书来源兜底轮询间隔, 0 表示关闭轮询
       retry-interval: 2s # 证书重载失败后的重试间隔
       poll-jitter-ratio: 0.1 # 成功轮询后的向下随机抖动比例
+      reload-timeout: 30s # 单次证书加载的超时时间, 0 表示不限制
       allow-insecure-http: false # 允许通过明文 HTTP 读取证书材料
 
   # OCI 对象元数据仓库配置
