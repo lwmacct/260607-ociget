@@ -3,10 +3,10 @@ package config
 import (
 	"testing"
 
-	"github.com/lwmacct/251207-go-pkg-cfgm/pkg/cfgm"
+	"github.com/lwmacct/251207-go-pkg-cfgm/pkg/cfgm/cfgmtest"
 )
 
-var files = cfgm.ConfigFiles[Config]{
+var files = cfgmtest.Files[Config]{
 	Manager:     Manager,
 	ExampleFile: "config/config.example.yaml",
 	RuntimeFile: "config/config.yaml",

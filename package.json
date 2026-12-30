@@ -1,7 +1,7 @@
 {
   "name": "@lwmacct/260607-ociget",
-  "version": "0.20.261201",
-  "packageManager": "pnpm@12.25.1",
+  "version": "0.21.261230",
+  "packageManager": "pnpm@12.31.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -16,21 +16,21 @@
   },
   "dependencies": {
     "@ant-design/icons": "^6.3.4",
-    "@lwmacct/260627-antd-workbench": "^0.64.261020",
-    "antd": "^6.7.2",
+    "@lwmacct/260627-antd-workbench": "^0.65.261207",
+    "antd": "^6.7.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7"
+    "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
     "@testing-library/react": "^16.3.3",
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
-    "jsdom": "^31.0.1",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   }
 }
